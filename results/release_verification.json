@@ -1,0 +1,81 @@
+{
+  "prompt_tokenization": {
+    "Toys_and_Games": {
+      "training_rows": 32,
+      "generation_rows": 32,
+      "exact": true
+    },
+    "Arts_Crafts_and_Sewing": {
+      "training_rows": 32,
+      "generation_rows": 32,
+      "exact": true
+    },
+    "Musical_Instruments": {
+      "training_rows": 32,
+      "generation_rows": 32,
+      "exact": true
+    }
+  },
+  "model_parity": {
+    "Toys_and_Games": {
+      "next_token_logits_exact": true,
+      "device": "cpu",
+      "dtype": "bfloat16"
+    },
+    "Arts_Crafts_and_Sewing": {
+      "next_token_logits_exact": true,
+      "device": "cpu",
+      "dtype": "bfloat16"
+    },
+    "Musical_Instruments": {
+      "next_token_logits_exact": true,
+      "device": "cpu",
+      "dtype": "bfloat16"
+    }
+  },
+  "source_data": {
+    "Toys_and_Games": {
+      "files_sha256_identical": {
+        "train": true,
+        "valid": true,
+        "test": true,
+        "info": true
+      },
+      "raw_source_sha256": {
+        "reviews": "30b9794b30d21ee65e9af00e5ab3759b7e10051137c32084192541847c052bfa",
+        "metadata": "48a91a75f0c365f431d8ffe2d45e7ba2ff4d95c6f6871d5230c4451233e4c38c"
+      }
+    },
+    "Arts_Crafts_and_Sewing": {
+      "files_sha256_identical": {
+        "train": true,
+        "valid": true,
+        "test": true,
+        "info": true
+      },
+      "raw_source_sha256": {
+        "reviews": "1b5fb8c771a3ba450ed9b55ca24258177f5c5ef7da64e392425f46e532f2ad94",
+        "metadata": "1f2a753e4abbd3de090d70c7bbba07fc3c1bb0d918ad635c610b83ba11f80b1b"
+      }
+    },
+    "Musical_Instruments": {
+      "files_sha256_identical": {
+        "train": true,
+        "valid": true,
+        "test": true,
+        "info": true
+      },
+      "raw_source_sha256": {
+        "reviews": "e3ae8a3f0d70bf63242a49539a8847d30216a3aa2938c049c7f43d0473fef1bc",
+        "metadata": "8e3f0dbe4c6c1aa5b32d350aa26072232beb6160ff3c5dadb44bca2c473a8b41"
+      }
+    }
+  },
+  "entry_points": {
+    "cpu_training": "passed: one optimizer update and validation-selected save on a tiny model",
+    "cpu_evaluation": "passed: B and D catalog-constrained decoding on the saved tiny model",
+    "hf_auto_model": "passed: complete released Toys checkpoint loads through AutoModelForCausalLM",
+    "complete_test_metrics": "recomputed from the archived six complete prediction files",
+    "gpu_rerun": false
+  }
+}

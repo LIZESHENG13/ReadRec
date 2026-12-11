@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readrec"
+version = "1.0.0"
+description = "Latent Readouts for LLM-Based Recommendation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = [
+  "torch>=2.4,<3",
+  "transformers==4.53.3",
+  "tokenizers==0.21.4",
+  "huggingface-hub>=0.34,<1",
+  "accelerate>=1,<2",
+  "safetensors>=0.4",
+  "numpy>=1.24",
+]
+
+[project.scripts]
+readrec = "readrec.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

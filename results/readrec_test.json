@@ -1,0 +1,92 @@
+{
+  "Toys": {
+    "B": {
+      "dataset": "Toys_and_Games",
+      "decoding": "B",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "8e8792836ea935dd211ebd1e90b7c6c853fa3e006f48322499b7e4595b998e9b",
+      "metrics": {
+        "samples": 6738,
+        "Recall@5": 0.08622736717126744,
+        "NDCG@5": 0.06467177987043145,
+        "Recall@10": 0.10878598990798456,
+        "NDCG@10": 0.07199925523283707
+      }
+    },
+    "D": {
+      "dataset": "Toys_and_Games",
+      "decoding": "D",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "1599af6897ac1bd527f7995fe1efb5dc77ad764658415775f73242ba2d488406",
+      "metrics": {
+        "samples": 6738,
+        "Recall@5": 0.09468685069753636,
+        "NDCG@5": 0.07138164470110278,
+        "Recall@10": 0.11813594538438706,
+        "NDCG@10": 0.0790642624657773
+      }
+    }
+  },
+  "Arts": {
+    "B": {
+      "dataset": "Arts_Crafts_and_Sewing",
+      "decoding": "B",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "b995734c9447626527fc454c4f7fc5d50c1c524183213d204a9c818413e449ab",
+      "metrics": {
+        "samples": 8765,
+        "Recall@5": 0.1159155733029093,
+        "NDCG@5": 0.09998589545824936,
+        "Recall@10": 0.14341129492298915,
+        "NDCG@10": 0.10888153666112868
+      }
+    },
+    "D": {
+      "dataset": "Arts_Crafts_and_Sewing",
+      "decoding": "D",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "bf58df98e42012e8140a1ad4c158c8ea63635c7168e009d149c05908a7b72128",
+      "metrics": {
+        "samples": 8765,
+        "Recall@5": 0.12504278379920136,
+        "NDCG@5": 0.10614116834662884,
+        "Recall@10": 0.14500855675984028,
+        "NDCG@10": 0.11255066913197499
+      }
+    }
+  },
+  "Instruments": {
+    "B": {
+      "dataset": "Musical_Instruments",
+      "decoding": "B",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "aa5aff0d3cd9abbd996f77a6da3cb5dfe791522a0c60e080e418e018cbfb6612",
+      "metrics": {
+        "samples": 8771,
+        "Recall@5": 0.10511914262911869,
+        "NDCG@5": 0.09055161359891978,
+        "Recall@10": 0.1249572454680196,
+        "NDCG@10": 0.09704611671482354
+      }
+    },
+    "D": {
+      "dataset": "Musical_Instruments",
+      "decoding": "D",
+      "complete": true,
+      "full_catalog": true,
+      "predictions_sha256": "e868580dd19e4d528fd3a722933cb714eee45dd8e24f182f980476ddc35fee79",
+      "metrics": {
+        "samples": 8771,
+        "Recall@5": 0.1071713601641774,
+        "NDCG@5": 0.09240212194250133,
+        "Recall@10": 0.12678143883251625,
+        "NDCG@10": 0.09874981680437259
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite Latent Readouts for LLM-Based Recommendation when using ReadRec."
+title: "Latent Readouts for LLM-Based Recommendation"
+type: software
+authors:
+  - name: "ReadRec contributors"
+version: 1.0.0
+date-released: 2026-12-11
+url: "https://github.com/LIZESHENG13/ReadRec"
+repository-code: "https://github.com/LIZESHENG13/ReadRec"
+license: Apache-2.0

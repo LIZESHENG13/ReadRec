@@ -1,0 +1,68 @@
+{
+  "Toys_and_Games": {
+    "train": {
+      "file": "Toys_and_Games/train/Toys_and_Games_5_2017-1-2018-11.csv",
+      "sha256": "02eae8dd4a0fa2aa3c8168f448e55dab9dfb8e269fc9d0bd2f5dacdcfee23aac",
+      "rows": 53898
+    },
+    "valid": {
+      "file": "Toys_and_Games/valid/Toys_and_Games_5_2017-1-2018-11.csv",
+      "sha256": "d5f88c735ade7c7b12fd913df045b4909105d071cbdd748fc3297f63f82477b8",
+      "rows": 6737
+    },
+    "test": {
+      "file": "Toys_and_Games/test/Toys_and_Games_5_2017-1-2018-11.csv",
+      "sha256": "a0914268088386500fb5c85d5c3d183b76bd3b70d34d3dd65facf58e0cd8fec0",
+      "rows": 6738
+    },
+    "info": {
+      "file": "Toys_and_Games/info/Toys_and_Games_5_2017-1-2018-11.txt",
+      "sha256": "bcc4819ae34a62bb03721d64d2b153fc0d1b02ecb5495ed94b111de8e6152744",
+      "rows": 6299
+    }
+  },
+  "Arts_Crafts_and_Sewing": {
+    "train": {
+      "file": "Arts_Crafts_and_Sewing/train/Arts_Crafts_and_Sewing_5_2016-4-2018-11.csv",
+      "sha256": "6ce8f4833eeb7660ccee283a334b2c6e396a46d80bbd731928b3b00a72b4bced",
+      "rows": 70117
+    },
+    "valid": {
+      "file": "Arts_Crafts_and_Sewing/valid/Arts_Crafts_and_Sewing_5_2016-4-2018-11.csv",
+      "sha256": "51bbc54930af222fbbf26827a20047542b281974d579645ca06040486587d3c7",
+      "rows": 8765
+    },
+    "test": {
+      "file": "Arts_Crafts_and_Sewing/test/Arts_Crafts_and_Sewing_5_2016-4-2018-11.csv",
+      "sha256": "5e3b492f9a4e63b37672ad72dab7392f96b1b002d7b2e1d8b32a88639930b401",
+      "rows": 8765
+    },
+    "info": {
+      "file": "Arts_Crafts_and_Sewing/info/Arts_Crafts_and_Sewing_5_2016-4-2018-11.txt",
+      "sha256": "5fda6e1e6852a79e929e719484b05ffe7a1ea900bd8df7897e81895bfc1733ef",
+      "rows": 6435
+    }
+  },
+  "Musical_Instruments": {
+    "train": {
+      "file": "Musical_Instruments/train/Musical_Instruments_5_2014-12-2018-10.csv",
+      "sha256": "ca7469b32ace2f5b2e619535e50e4f31b6ed6e6f5b42cbe7ba8a701c47fadba4",
+      "rows": 70168
+    },
+    "valid": {
+      "file": "Musical_Instruments/valid/Musical_Instruments_5_2014-12-2018-10.csv",
+      "sha256": "dedbf2615b5c02251fd6014e42ec8ab1f5bbd5084a110e4f8b230406983716cc",
+      "rows": 8771
+    },
+    "test": {
+      "file": "Musical_Instruments/test/Musical_Instruments_5_2014-12-2018-10.csv",
+      "sha256": "0d1c63a4144dff2bceaf43704640e6e65e736920d8b5846aac641142d52b3862",
+      "rows": 8771
+    },
+    "info": {
+      "file": "Musical_Instruments/info/Musical_Instruments_5_2014-12-2018-10.txt",
+      "sha256": "e402fca270f7e7204f2e243a129ab3e34fe2e6544f5824a0d6bdfae6139ac14b",
+      "rows": 5253
+    }
+  }
+}
