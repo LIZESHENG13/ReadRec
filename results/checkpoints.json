@@ -32,7 +32,11 @@
       "tokenizer_config.json": "460d58611b19c8de07cbfb81cb87b16d24d8c1703a01f0caea1e438c1a5192e3",
       "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
     },
-    "bytes": 3102586718
+    "bytes": 3102586718,
+    "huggingface_repo": "LiZesheng/ReadRec-Qwen2.5-1.5B-Toys",
+    "huggingface_url": "https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Toys",
+    "huggingface_commit": "7c842671bca75a203fc6b21d7a4d3d832c7e5fe6",
+    "remote_sha256_verified": true
   },
   "ReadRec-Qwen2.5-1.5B-Arts": {
     "provenance": {
@@ -67,7 +71,11 @@
       "tokenizer_config.json": "460d58611b19c8de07cbfb81cb87b16d24d8c1703a01f0caea1e438c1a5192e3",
       "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
     },
-    "bytes": 3102586728
+    "bytes": 3102586728,
+    "huggingface_repo": "LiZesheng/ReadRec-Qwen2.5-1.5B-Arts",
+    "huggingface_url": "https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Arts",
+    "huggingface_commit": "baa28152ae0f988fd097f80f85a92def228a04c9",
+    "remote_sha256_verified": true
   },
   "ReadRec-Qwen2.5-1.5B-Instruments": {
     "provenance": {
@@ -102,6 +110,10 @@
       "tokenizer_config.json": "460d58611b19c8de07cbfb81cb87b16d24d8c1703a01f0caea1e438c1a5192e3",
       "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
     },
-    "bytes": 3102586732
+    "bytes": 3102586732,
+    "huggingface_repo": "LiZesheng/ReadRec-Qwen2.5-1.5B-Instruments",
+    "huggingface_url": "https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Instruments",
+    "huggingface_commit": "122edf680d2ee0054adef84447f4c2ee4f1b980d",
+    "remote_sha256_verified": true
   }
 }

@@ -5,6 +5,29 @@ and four independently learned readout embeddings. The vocabulary includes
 Thought, StartPredict, and EndPredict special tokens.
 ReadRec-B and ReadRec-D load the same model and use different beam scoring.
 
+## Download and load
+
+The public model IDs are
+
+    LiZesheng/ReadRec-Qwen2.5-1.5B-Toys
+    LiZesheng/ReadRec-Qwen2.5-1.5B-Arts
+    LiZesheng/ReadRec-Qwen2.5-1.5B-Instruments
+
+The package downloads a checkpoint when given its model ID.
+
+    from readrec.runtime import load_checkpoint
+    model, tokenizer = load_checkpoint("LiZesheng/ReadRec-Qwen2.5-1.5B-Arts")
+
+To download the complete folder explicitly, use
+
+    hf download LiZesheng/ReadRec-Qwen2.5-1.5B-Arts \
+      --local-dir checkpoints/ReadRec-Qwen2.5-1.5B-Arts
+
+All release files have been checked against their published SHA-256 values.
+The checkpoint manifest records the immutable Hub commit for each model.
+
+## File format
+
 Each model folder contains
 
     config.json

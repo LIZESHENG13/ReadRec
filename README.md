@@ -21,6 +21,26 @@ Use Python 3.11 or later and install a PyTorch build appropriate for your machin
 The package pins Transformers 4.53.3, the version used for the experiments.
 The recorded experiments used PyTorch 2.14.0+cu130 on A800 GPUs.
 
+## Pretrained checkpoints
+
+The complete fine-tuned decoder and four readouts are available for each domain.
+ReadRec-B and ReadRec-D share the same checkpoint.
+
+| Dataset | Hugging Face model |
+|---|---|
+| Toys | [ReadRec-Qwen2.5-1.5B-Toys](https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Toys) |
+| Arts | [ReadRec-Qwen2.5-1.5B-Arts](https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Arts) |
+| Instruments | [ReadRec-Qwen2.5-1.5B-Instruments](https://huggingface.co/LiZesheng/ReadRec-Qwen2.5-1.5B-Instruments) |
+
+Pass a model ID directly to the evaluation or recommendation command, for example
+
+    readrec evaluate \
+      --checkpoint LiZesheng/ReadRec-Qwen2.5-1.5B-Arts \
+      --data-root data \
+      --dataset Arts_Crafts_and_Sewing \
+      --split test --decoding D \
+      --output runs/arts-pretrained/evaluation
+
 ## Prepare the data
 
 The paper evaluates Amazon Reviews 2018 Toys and Games, Arts Crafts and Sewing,
@@ -95,9 +115,8 @@ Complete test splits, Qwen2.5-1.5B, four independent readouts.
 
 [The result files](results/) record unrounded scores and prediction hashes.
 See [the checkpoint guide](docs/checkpoints.md) for the model format and loading.
-Three full checkpoint bundles have been prepared for release. Their tensor
-hashes and validation-selection records are in results/checkpoints.json.
-Checkpoint download URLs will be added when the model files are published.
+The tensor hashes and validation-selection records of the three published
+checkpoints are in results/checkpoints.json.
 
 ## Structure
 

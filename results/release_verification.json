@@ -77,5 +77,25 @@
     "hf_auto_model": "passed: complete released Toys checkpoint loads through AutoModelForCausalLM",
     "complete_test_metrics": "recomputed from the archived six complete prediction files",
     "gpu_rerun": false
+  },
+  "huggingface": {
+    "ReadRec-Qwen2.5-1.5B-Toys": {
+      "repo_id": "LiZesheng/ReadRec-Qwen2.5-1.5B-Toys",
+      "revision": "7c842671bca75a203fc6b21d7a4d3d832c7e5fe6",
+      "public": true,
+      "verified_files": 18
+    },
+    "ReadRec-Qwen2.5-1.5B-Arts": {
+      "repo_id": "LiZesheng/ReadRec-Qwen2.5-1.5B-Arts",
+      "revision": "baa28152ae0f988fd097f80f85a92def228a04c9",
+      "public": true,
+      "verified_files": 18
+    },
+    "ReadRec-Qwen2.5-1.5B-Instruments": {
+      "repo_id": "LiZesheng/ReadRec-Qwen2.5-1.5B-Instruments",
+      "revision": "122edf680d2ee0054adef84447f4c2ee4f1b980d",
+      "public": true,
+      "verified_files": 18
+    }
   }
 }
